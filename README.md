@@ -31,6 +31,10 @@ The [saved previews](Python/TP2/previews) list the commands. The two `*_check.py
 
 ## Bonus TP 3 · Dobot Magician E6
 
+[![Dobot Magician E6 with its six joints and close-ups](images/dobot/23-e6-joint-details.png)](images/dobot)
+
+[Joint ranges and close-ups](images/dobot) · [Seven simulated moves](images/dobot/24-hanoi-moves.png) · [Simulation log](Python/TP3/logs/hanoi.txt)
+
 We completed the five programming tasks in the [Tower of Hanoi solution](Python/TP3/tp3.py). The [starter](Python/TP3/tp3_starter.py) and [simulator](Python/TP3/cobot.py) came with the exercise. We used the simulator’s default positions for A, B and C. We did not teach points on the physical arm or demonstrate this task live.
 
 ```sh
