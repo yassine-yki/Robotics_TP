@@ -1,0 +1,58 @@
+[SIM ] ready
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=120.0
+[SIM ] grab    block 1 on A
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=60.0
+[SIM ] release block 1 on C   {'A': [3, 2], 'B': [], 'C': [1]}
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=90.0
+[SIM ] grab    block 2 on A
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=60.0
+[SIM ] release block 2 on B   {'A': [3], 'B': [2], 'C': [1]}
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=60.0
+[SIM ] grab    block 1 on C
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=90.0
+[SIM ] release block 1 on B   {'A': [3], 'B': [2, 1], 'C': []}
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=60.0
+[SIM ] grab    block 3 on A
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=60.0
+[SIM ] release block 3 on C   {'A': [], 'B': [2, 1], 'C': [3]}
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=90.0
+[SIM ] grab    block 1 on B
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=60.0
+[SIM ] release block 1 on A   {'A': [1], 'B': [2], 'C': [3]}
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=0.0  z=60.0
+[SIM ] grab    block 2 on B
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=90.0
+[SIM ] release block 2 on C   {'A': [1], 'B': [], 'C': [3, 2]}
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=-70.0  z=60.0
+[SIM ] grab    block 1 on A
+[SIM ] go      x=250.0  y=-70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=120.0
+[SIM ] release block 1 on C   {'A': [], 'B': [], 'C': [3, 2, 1]}
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] ready

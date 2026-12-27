@@ -1,0 +1,16 @@
+OFFLINE PREVIEW. No hardware connected. No measured results.
+Greeting
+Motion: raise both
+Motion: reset
+New arm dance (0.5 s between actions)
+Motion: raise right
+Motion: reset
+Motion: raise left
+Motion: reset
+Motion: raise both
+Motion: reset
+Walk forward: 3 steps
+Turn right toward 180 deg. Check yaw after each motion (tolerance 5 deg).
+Motion: reset
+Servo: RightElbowFlex to 85 deg, then restore its starting angle
+Servo: LeftElbowFlex to 95 deg, then restore its starting angle

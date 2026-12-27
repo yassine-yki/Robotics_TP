@@ -1,0 +1,13 @@
+OFFLINE PREVIEW | No hardware connected. Waits are skipped.
+Start balancing
+Allow the car to balance: 2 s
+Forward: 15 cm/s for 2 s
+Stop motion and keep balancing
+Pause: 1 s
+Start balancing
+Turn right: 90 deg at 45 deg/s
+Sway dance (predefined in Python)
+Turn left: 15 deg at 30 deg/s
+Turn right: 30 deg at 30 deg/s
+Turn left: 15 deg at 30 deg/s
+Stop motion and keep balancing

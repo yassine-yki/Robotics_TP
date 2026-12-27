@@ -1,0 +1,10 @@
+[SIM ] ready
+tool: (300.0, 0.0, 300.0)
+[SIM ] go      x=250.0  y=0.0  z=200.0
+[SIM ] go      x=250.0  y=0.0  z=100.0
+[SIM ] go      x=250.0  y=0.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] go      x=250.0  y=70.0  z=100.0
+destination: (250.0, 70.0, 100.0)
+[SIM ] go      x=250.0  y=70.0  z=190.0
+[SIM ] ready

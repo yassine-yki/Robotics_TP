@@ -1,0 +1,8 @@
+[SIM ] ready
+[SIM ] go      x=250.0  y=0.0  z=200.0
+[SIM ] go      x=250.0  y=0.0  z=100.0
+Testing robot.go(250, 70, 100)
+CobotError: go: COLLISION, sideways movement too low (z=100)
+[SIM ] ready
+Testing robot.go(450, 0, 200)
+CobotError: go: distance 450 mm from the base, allowed 150 to 400
